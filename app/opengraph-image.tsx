@@ -1,7 +1,5 @@
 import { ImageResponse } from "next/og";
 
-export const runtime = "edge";
-
 export const alt = "Zentreks Consulting - Strategic Consulting Since 2008";
 export const size = {
   width: 1200,

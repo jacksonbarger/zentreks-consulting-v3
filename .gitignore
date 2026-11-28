@@ -41,3 +41,9 @@ yarn-error.log*
 next-env.d.ts
 .env*.local
 scripts/newsletter-agent/node_modules/
+
+# cloudflare / opennext
+.open-next
+.wrangler
+.dev.vars*
+!.dev.vars.example
