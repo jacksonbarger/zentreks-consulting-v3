@@ -1,0 +1,7 @@
+# Copy to .dev.vars for local `npm run preview`. In production these are
+# Worker secrets (Cloudflare dashboard → zentreks-consulting → Settings → Variables and Secrets).
+RESEND_API_KEY=
+CONVERTKIT_API_KEY=
+CONVERTKIT_FORM_ID=
+NOTIFICATION_EMAIL=
+NOTIFICATION_FROM=
